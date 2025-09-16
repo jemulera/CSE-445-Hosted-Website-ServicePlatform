@@ -1,0 +1,15 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<Users>
+  <User>
+    <Username>admin</Username>
+    <Password>u64oA4XVsEXNT0jtlRrMzwD3gMXW2FIz+6INHJq+38o=</Password>
+    <Role>admin</Role>
+    <Salt>5QVunbdSntFEf4MtbPmcVQ==</Salt>
+  </User>
+  <User>
+    <Username>member</Username>
+    <Password>ZOwz2sTGEQsEWf6iAmKMRG/vP1zdl+0rilr/oyl4TQs=</Password>
+    <Role>member</Role>
+    <Salt>nvwEBULwlDwTK2eNSD/87Q==</Salt>
+  </User>
+</Users>

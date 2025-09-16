@@ -1,0 +1,18 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<Users>
+  <User>
+    <Username>staff</Username>
+    <Password>staff</Password>
+    <Role>staff</Role>
+  </User>
+  <User>
+    <Username>staff2</Username>
+    <Password>staff2</Password>
+    <Role>staff</Role>
+  </User>
+  <User>
+    <Username>staff3</Username>
+    <Password>staff3</Password>
+    <Role>staff</Role>
+  </User>
+</Users>

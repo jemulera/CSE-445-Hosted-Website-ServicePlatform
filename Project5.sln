@@ -1,0 +1,31 @@
+﻿
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio Version 17
+VisualStudioVersion = 17.13.35806.99
+MinimumVisualStudioVersion = 10.0.40219.1
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "Project5", "Project5\Project5.csproj", "{0EC07977-31C3-46ED-A8D7-22384F49BA38}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "EncryptionDLL", "EncryptionDLL\EncryptionDLL.csproj", "{59A7AE0D-2A44-4BFA-8E91-3C11C2D3B810}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Release|Any CPU = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{0EC07977-31C3-46ED-A8D7-22384F49BA38}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{0EC07977-31C3-46ED-A8D7-22384F49BA38}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{0EC07977-31C3-46ED-A8D7-22384F49BA38}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{0EC07977-31C3-46ED-A8D7-22384F49BA38}.Release|Any CPU.Build.0 = Release|Any CPU
+		{59A7AE0D-2A44-4BFA-8E91-3C11C2D3B810}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{59A7AE0D-2A44-4BFA-8E91-3C11C2D3B810}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{59A7AE0D-2A44-4BFA-8E91-3C11C2D3B810}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{59A7AE0D-2A44-4BFA-8E91-3C11C2D3B810}.Release|Any CPU.Build.0 = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(SolutionProperties) = preSolution
+		HideSolutionNode = FALSE
+	EndGlobalSection
+	GlobalSection(ExtensibilityGlobals) = postSolution
+		SolutionGuid = {E2E83FE1-3C49-4D7A-8B1E-864870DD87F6}
+	EndGlobalSection
+EndGlobal
